@@ -10,9 +10,10 @@ A solução garante conformidade estrita com as diretrizes de segurança da LGPD
 
 Garante que os teus ficheiros estão organizados exatamente desta forma na tua máquina (Kali Linux):
 
+```text
 projeto-criptografia-homomorfica/
 ├── docker-compose.yml           # Arquivo de infraestrutura do LocalStack
-├── README.txt                   # Este guia de instruções técnico
+├── README.md                    # Manual de instruções principal
 ├── client/                      # Diretório do Cliente (Trusted Side)
 │   ├── Dockerfile               # Isolamento de ambiente do cliente
 │   ├── requirements.txt         # Dependências do Python no cliente
@@ -23,7 +24,6 @@ projeto-criptografia-homomorfica/
     ├── Dockerfile               # Isolamento de ambiente do servidor
     ├── requirements.txt         # Dependências do Python no servidor
     └── server_process.py        # Algoritmo de processamento homomórfico (.sum())
-
 ---
 
 ## 🛠️ Pré-requisitos
